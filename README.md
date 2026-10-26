@@ -6,6 +6,10 @@ and two items, designed to complement the original game's style.**
 Hold a button, the game slows down behind a gold-and-navy wheel, and you pick a **handgun**, a **pump-action shotgun**, a
 **rocket launcher**, a **donut** or a **beer**. It's a drop-in `d3d8.dll`: no game files are changed, and none are included.
 
+> 🎉 **100,000+ views on [r/SimpsonsHitAndRun](https://www.reddit.com/r/SimpsonsHitAndRun/comments/1xacq6w/)!**
+>
+> Thank you to everyone who watched, downloaded, played, shared, or supported Unleashed during its first week. The response has been incredible, and seeing people enjoy the mod has meant a lot. ❤️
+
 [**⬇ Download the latest release**](../../releases/latest)
 
 ![Homer firing the rocket launcher at a Buzz Cola truck](docs/images/rpg-truck.jpg)
